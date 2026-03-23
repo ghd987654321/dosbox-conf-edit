@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=DOSBox Configuration File Editor
+Type=Application
+Icon=dosbox-conf-edit
+Exec=dosbox-conf-edit %u
+Terminal=false
